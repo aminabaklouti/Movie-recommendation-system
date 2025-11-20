@@ -1,0 +1,34 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Build / distribution folders
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Temporary system files
+Thumbs.db
+.DS_Store
+
+# Jupyter hidden folder
+.jupyter/
+
+# Python virtual envs
+env/
+venv/
+.venv/
+
+# Cache / temp
+*.log
+*.tmp
+
+# If you want to ignore PDF generated reports (optional)
+*.pdf
+
+
